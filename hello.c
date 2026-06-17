@@ -2,6 +2,8 @@
 
 int main()
 {
-    printf("Hello Raspberry Pi!\n");
-    return 0;
+    int i = 0;
+    while (i < 10) {
+        printf("Hello, World! %d\n", i);
+        i++;    }
 }
