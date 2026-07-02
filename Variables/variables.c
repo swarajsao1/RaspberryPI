@@ -3,7 +3,7 @@
 
 int main() {
     int x = -5;
-    unsigned int ux = 5;
+    unsigned int ux = -5;
     long long int llx = -1234567890123456789LL;
     
     float y = 3.14f;
@@ -25,7 +25,8 @@ int main() {
     printf("Unsigned Integer for x: %u\n", x);
     
     printf("Unsigned Integer: %u\n", ux);
-    //printf("Signed Integer ux: %d\n", ux);
+
+    printf("Signed Integer ux: %d\n", ux);
     
     printf("Long Long Integer: %lld\n", llx);
     
