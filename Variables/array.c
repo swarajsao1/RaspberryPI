@@ -36,6 +36,53 @@ int main() {
     printf("Max: %lf\n", max);
 
     // Finding Row-wise and Column-wise sum of the array
+    double row_sum[5] = {0}; // row_sum = {0, 0, 0, 0, 0}
+    double col_sum[5] = {0}; // col_sum = {0, 0, 0, 0, 0}
+    for (int i = 0; i<5; i++) {
+        for (int j = 0; j<5; j++) {
+            row_sum[i] += u[i][j];
+            col_sum[j] += u[i][j];
+        }
+    }
+    printf("Row-wise sum:\n");
+    for (int i = 0; i<5; i++) {
+        printf("%lf ", row_sum[i]);
+        printf("\n");
+    }
+    printf("Column-wise sum:\n");
+    for (int i = 0; i<5; i++) {
+        printf("%lf ", col_sum[i]);
+    }
+    printf("\n");
+
+    // Finding the sum of diagonal elements of the array
+    double diag_sum = 0;
+    for (int i = 0; i<5; i++) {
+        diag_sum += u[i][i];
+    }
+    printf("Sum of diagonal elements: %lf\n", diag_sum);
+
+    // Finding the sum of anti-diagonal elements of the array
+    double anti_diag_sum = 0;
+    for (int i = 0; i<5; i++) {
+        anti_diag_sum += u[i][4 - i];
+    }
+    printf("Sum of anti-diagonal elements: %lf\n", anti_diag_sum);
+
+    // Finding transpose of the array
+    double transpose[5][5];
+    for (int i = 0; i<5; i++) {
+        for (int j = 0; j<5; j++) {
+            transpose[j][i] = u[i][j];
+        }
+    }
+    printf("Transpose of the array:\n");
+    for (int i = 0; i<5; i++) {
+        for (int j = 0; j<5; j++) {
+            printf("%lf ", transpose[i][j]);
+        }
+        printf("\n");
+    }
 
     return 0;
 }
